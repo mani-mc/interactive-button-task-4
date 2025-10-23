@@ -1,5 +1,4 @@
 🎨 Random Background Color Changer
-📌 Description
 
 The Random Background Color Changer is a fun and simple web project built with HTML and JavaScript.
 With just one click, the website randomly changes its background color, providing an interactive and visually engaging experience.
@@ -26,9 +25,9 @@ Great beginner project for learning JavaScript DOM manipulation
 
 🚀 Live Preview  : https://mani-mc.github.io/interactive-button-task-4/
 
+📸 Screenshot
+
 <img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/b632171f-1814-4961-85be-c07aaa0134fe" />
 
 
-🔗 Live Demo
 
-📸 Screenshot
